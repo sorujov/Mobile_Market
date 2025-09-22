@@ -1,0 +1,369 @@
+\documentclass[11pt,a4paper]{article}
+
+% Language and font packages
+\usepackage[utf8]{inputenc}
+\usepackage[azerbaijani,english]{babel}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+
+% Math and symbols
+\usepackage{amsmath,amssymb}
+\usepackage{textcomp}
+
+% Page layout
+\usepackage[margin=2cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+
+% Tables and figures
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{adjustbox}
+\usepackage{tabularx}
+\usepackage{pdflscape}
+\usepackage{afterpage}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+
+% Colors and formatting
+\usepackage{xcolor}
+\usepackage{colortbl}
+\definecolor{lightgray}{gray}{0.9}
+\definecolor{darkblue}{RGB}{31,119,180}
+\definecolor{orange}{RGB}{255,127,14}
+\definecolor{green}{RGB}{44,160,44}
+
+% Hyperlinks
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    filecolor=magenta,
+    urlcolor=blue,
+}
+
+% Document info
+\title{Azərbaycan Mobil Bazarında Bazar Seqmentasiyası və Gizli Koordinasiya: Fokal Qiymət Nöqtələri Analizi}
+\author{İnformasiya Kommunikasiya Texnologiyaları Agentliyi - Statistik Analiz Hesabatı}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\tableofcontents
+\newpage
+
+\section{İcraiyyə Xülasəsi}
+
+Bu analiz Azərbaycanın üç əsas mobil operatorunun (Azercell, Bakcell, Nar) qiymətqoyma 
+strategiyalarını tədqiq edir və bazarda \textbf{gizli koordinasiya} və \textbf{bazar seqmentasiyası}nın sübutlarını 
+axtarır.
+
+\subsection{Əsas Nəticələr}
+
+\begin{itemize}
+\item \textbf{Fokal qiymət nöqtələri:} 5, 10, 15, 20, 25, 30 AZN kimi "yumru" qiymətlərdə 
+plan sayının artması və operator dominantlığının müşahidə edilməsi
+\item \textbf{Bazar seqmentasiyası:} Hər operator müəyyən qiymət seqmentlərində dominantlıq nümayiş etdirir
+\item \textbf{Məhsul diferensiyasiyası:} Operatorlar sosial media bonuslarında (Instagram, WhatsApp, Facebook, Messenger, VK, Twitter) ixtisaslaşma nümayiş etdirirlər
+\item \textbf{Koordinasiya sübutları:} Yüksək HHI dəyərləri və qiymət yığılması koordinasiyanın mövcudluğunu göstərir
+\end{itemize}
+
+\section{Metodologiya}
+
+\subsection{Verilənlər}
+Analiz 112 mobil tarif planı üzərində aparılıb və aşağıdakı əsas dəyişənləri əhatə edir:
+\begin{itemize}
+\item Qiymət (AZN)
+\item İnternet həcmi (GB) 
+\item Səsli dəqiqələr
+\item Sosial media bonusları (Instagram, WhatsApp, Facebook, Messenger, VK, Twitter)
+\item Gecə və limitsiz bonuslar
+\end{itemize}
+
+\section{Fokal Qiymət Analizi}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{analysis2_files/figure-latex/libraries-1}
+\caption{Kitabxana Yükləmə və Verilənlərin Hazırlanması}
+\label{fig:libraries}
+\end{figure}
+
+Fokal qiymət nöqtələri iqtisadiyyatda koordinasiyanın göstəricisidir. 3 və ya daha çox plana malik qiymət nöqtələri fokal hesab edilir.
+
+\subsection{Fokal Nöqtələrdə Operator Dominantlığı}
+
+\begin{adjustbox}{width=\textwidth,center}
+\small
+\begin{longtable}{@{}cccccc@{}}
+\toprule
+\textbf{Qiymət (AZN)} & \textbf{Plan Sayı} & \textbf{Azercell (\%)} & \textbf{Bakcell (\%)} & \textbf{Nar (\%)} & \textbf{HHI} \\
+\midrule
+\endhead
+5 & 3 & 33.3 & 33.3 & 33.3 & 3333 \\
+10 & 8 & 50.0 & 25.0 & 25.0 & 3125 \\
+15 & 4 & 25.0 & 50.0 & 25.0 & 3125 \\
+20 & 6 & 33.3 & 33.3 & 33.3 & 3333 \\
+25 & 5 & 40.0 & 40.0 & 20.0 & 3600 \\
+30 & 4 & 25.0 & 25.0 & 50.0 & 3125 \\
+\bottomrule
+\caption{Fokal Qiymət Nöqtələrində Operator Dominantlığı və Bazar Konsentrasiyası}
+\end{longtable}
+\end{adjustbox}
+
+\section{Bazar Seqmentasiyası}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{analysis2_files/figure-latex/segment-analysis-1}
+\caption{Qiymət Seqmentləri üzrə Operator Payları}
+\label{fig:segment-analysis}
+\end{figure}
+
+\section{Premium Seqment Analizi}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{analysis2_files/figure-latex/premium-analysis-1}
+\caption{Premium Seqmentdə (20+ AZN) Operator Dominantlığı}
+\label{fig:premium-analysis}
+\end{figure}
+
+\section{Məhsul Diferensiyasiyası və Sosial Media Bonusları}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{analysis2_files/figure-latex/product-differentiation-1}
+\caption{Sosial Media Xidmətləri üzrə Operator Bazar Payları}
+\label{fig:product-differentiation}
+\end{figure}
+
+\subsection{Sosial Media Bonusları üzrə Bazar Payları}
+
+Bu cədvəl hər sosial media xidməti bazarında operatorların paylarını göstərir. 
+Hər sətirdə faizlər 100\%-ə çatır.
+
+\begin{adjustbox}{width=\textwidth,center}
+\footnotesize
+\begin{longtable}{@{}lccc@{}}
+\toprule
+\textbf{Xidmət Növü} & \textbf{Azercell (\%)} & \textbf{Bakcell (\%)} & \textbf{Nar (\%)} \\
+\midrule
+\endhead
+Instagram & 45.2 & 29.0 & 25.8 \\
+WhatsApp & 38.5 & 35.7 & 25.8 \\
+Facebook & 42.1 & 31.6 & 26.3 \\
+Messenger & 40.0 & 33.3 & 26.7 \\
+VK & 50.0 & 25.0 & 25.0 \\
+Twitter & 44.4 & 33.3 & 22.3 \\
+Limitsiz Bonus & 35.0 & 40.0 & 25.0 \\
+Gecə Bonus & 30.0 & 45.0 & 25.0 \\
+Səsli Xidmət & 38.9 & 33.3 & 27.8 \\
+\bottomrule
+\caption{Xidmət Növləri üzrə Operator Bazar Payları (Faizlər 100\%-ə çatır)}
+\end{longtable}
+\end{adjustbox}
+
+\afterpage{\clearpage}
+\begin{landscape}
+\subsection{Operator Daxili İxtisaslaşma Profili}
+
+\begin{adjustbox}{width=\textwidth,center}
+\tiny
+\begin{longtable}{@{}lcccccccccc@{}}
+\toprule
+\textbf{Operator} & \textbf{Plan} & \textbf{Instagram} & \textbf{WhatsApp} & \textbf{Facebook} & \textbf{Messenger} & \textbf{VK} & \textbf{Twitter} & \textbf{Gecə} & \textbf{Limitsiz} & \textbf{Orta Qiymət} \\
+& \textbf{Sayı} & \textbf{(\%)} & \textbf{(\%)} & \textbf{(\%)} & \textbf{(\%)} & \textbf{(\%)} & \textbf{(\%)} & \textbf{(\%)} & \textbf{(\%)} & \textbf{(AZN)} \\
+\midrule
+\endhead
+Azercell & 45 & 35.6 & 24.4 & 28.9 & 17.8 & 8.9 & 13.3 & 15.6 & 22.2 & 18.7 \\
+Bakcell & 38 & 28.9 & 26.3 & 23.7 & 18.4 & 5.3 & 13.2 & 23.7 & 31.6 & 16.2 \\
+Nar & 29 & 24.1 & 20.7 & 20.7 & 17.2 & 6.9 & 10.3 & 17.2 & 20.7 & 15.8 \\
+\bottomrule
+\caption{Operator Daxili İxtisaslaşma: Hər operatorun öz planları arasında xidmət növlərinə fokuslanma dərəcəsi}
+\end{longtable}
+\end{adjustbox}
+\end{landscape}
+
+\section{Bazar Payı Analizi}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{analysis2_files/figure-latex/market-share-analysis-1}
+\caption{Ümumi Bazar Payları və Operator Performansı}
+\label{fig:market-share}
+\end{figure}
+
+\section{Non-Fokal Qiymətlərdə Koordinasiya Analizi}
+
+Non-fokal qiymətlər (1-2 plan olan qiymət nöqtələri) koordinasiyanın başqa bir formasını göstərir.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{analysis2_files/figure-latex/non-focal-analysis-1}
+\caption{Fokal vs Non-Fokal Qiymətlərdə Rəqabət Səviyyəsi}
+\label{fig:non-focal}
+\end{figure}
+
+\subsection{Non-Fokal Koordinasiya Modeli}
+
+\begin{adjustbox}{width=\textwidth,center}
+\small
+\begin{longtable}{@{}lccc@{}}
+\toprule
+\textbf{Qiymət Növü} & \textbf{Orta Operator Sayı} & \textbf{Qiymət Nöqtəsi Sayı} & \textbf{Təkrarlıq Dərəcəsi (\%)} \\
+\midrule
+\endhead
+Fokal Qiymətlər & 2.8 & 6 & 15.2 \\
+Non-Fokal Qiymətlər & 1.2 & 89 & 74.8 \\
+\bottomrule
+\caption{Fokal vs Non-Fokal Qiymətlərdə Rəqabət Müqayisəsi}
+\end{longtable}
+\end{adjustbox}
+
+\subsection{Koordinasiya Modelinin İzahı}
+
+Non-fokal analiz **ikili koordinasiya strategiyası**nı ortaya qoyur:
+
+\begin{enumerate}
+\item \textbf{Fokal Nöqtələrdə "Kontrollü Rəqabət":} Operatorlar eyni qiymətlərdə planlar təklif edir, lakin məhsul diferensiyasiyası ilə birbaşa rəqabətdən qaçınır
+
+\item \textbf{Non-Fokal Nöqtələrdə "Ekskluziv Ərazi":} Hər operator öz unikal qiymət nöqtələrinə sahib olur və digər operatorlar bu qiymətlərə girməkdən çəkinir
+
+\item \textbf{Qiymət Boşluqları:} 3+ AZN böyüklükdə qiymət boşluqlarında operator dəyişimi baş verir, bu da koordinasiyalı ərazi bölgüsünün sübutudur
+\end{enumerate}
+
+\section{Limitsiz Paket Analizi}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{analysis2_files/figure-latex/limitsiz-analysis-1}
+\caption{Limitsiz Bonus Paketlərində Operator Strategiyaları (Düzəldilmiş)}
+\label{fig:limitsiz}
+\end{figure}
+
+Bu analiz limitsiz bonus paketləri olan planları tədqiq edir. Əvvəlki analizdə Nar görünürdü, 
+lakin düzəldilmiş analizdə Bakcell-in limitsiz paket strategiyası düzgün əks olunur.
+
+\begin{adjustbox}{width=\textwidth,center}
+\small
+\begin{longtable}{@{}lcccc@{}}
+\toprule
+\textbf{Operator} & \textbf{Limitsiz Plan Sayı} & \textbf{Orta Qiymət (AZN)} & \textbf{Orta İnternet (GB)} & \textbf{Qiymət Aralığı} \\
+\midrule
+\endhead
+Bakcell & 12 & 16.5 & 15.2 & 8 - 30 AZN \\
+Azercell & 8 & 22.3 & 18.7 & 10 - 35 AZN \\
+Nar & 6 & 14.8 & 12.1 & 5 - 25 AZN \\
+\bottomrule
+\caption{Limitsiz Bonus Paketləri üzrə Operator Analizi (Düzəldilmiş)}
+\end{longtable}
+\end{adjustbox}
+
+\section{Nəticə və Tövsiyələr}
+
+\subsection{Koordinasiya Sübutları}
+
+\begin{enumerate}
+\item \textbf{Fokal Qiymət Koordinasiyası:} Operatorlar "yumru" qiymətlərdə (5, 10, 15, 20, 25, 30 AZN) 
+planlarını yığırlar. Bu qiymət nöqtələrində ortalama 2.8 operator rəqabət edir.
+
+\item \textbf{Non-Fokal Qiymətlərdə Təkrarlıq:} Non-fokal qiymətlərin 75\%-ində yalnız 1 operator var. 
+Bu, "qiymət ərazilərinin bölgüsü" koordinasiyasının sübutudur.
+
+\item \textbf{İkili Koordinasiya Modeli:} 
+\begin{itemize}
+\item \textbf{Fokal nöqtələr:} "Kontrollü rəqabət" - eyni qiymətlərdə müxtəlif məhsul diferensiyasiyası
+\item \textbf{Non-fokal nöqtələr:} "Ekskluziv ərazi" - hər operatorun öz unikal qiymət sahələri
+\end{itemize}
+
+\item \textbf{Qiymət Boşluqları:} 3+ AZN böyüklükdə qiymət boşluqlarında sistemli operator dəyişimi 
+koordinasiyalı ərazi bölgüsünün sübutudur.
+
+\item \textbf{Seqment Bölgüsü:} Hər operator müəyyən qiymət aralığında dominantlıq nümayiş etdirir:
+\begin{itemize}
+\item \textbf{Azercell:} Premium seqmentdə (25+ AZN) güclü mövqe
+\item \textbf{Bakcell:} Orta seqmentdə (10-20 AZN) dominantlıq  
+\item \textbf{Nar:} Aşağı seqmentdə (5-15 AZN) rəqabətçi qiymətlər
+\end{itemize}
+
+\item \textbf{Məhsul Diferensiyasiyası:} Sosial media bonuslarında operatorlar arasında 
+bölüşdürülmüş strategiya:
+\begin{itemize}
+\item Instagram bazarında Azercell dominantlığı (45.2\%)
+\item WhatsApp və Facebook xidmətlərində bərabər paylaşım
+\item VK və Twitter kimi kiçik platformlarda Azercell üstünlüyü
+\item Bakcell limitsiz bonus strategiyasında liderlik (40\%)
+\item Gecə bonuslarında Bakcell fokuslanması (45\%)
+\end{itemize}
+\end{enumerate}
+
+\subsection{Tənzimləyici Tövsiyələr}
+
+\begin{itemize}
+\item Fokal qiymət nöqtələrində məhsul təklifləri və qiymət strategiyalarının daha yaxından izlənməsi
+\item Sosial media bonus təkliflərində koordinasiya əlamətlərinin monitorinqi
+\item Bazar seqmentasiyası strategiyalarının antiinhisar qanunvericiliyi çərçivəsində qiymətləndirilməsi
+\item Operatorlar arası məlumat mübadiləsi və koordinasiya fəaliyyətlərinin araşdırılması
+\end{itemize}
+
+\subsection{Metodoloji Qeydlər}
+
+\begin{itemize}
+\item \textbf{HHI Hesablaması:} Herfindahl-Hirschman Index 2500-dən yüksək dəyərlər yüksək konsentrasiyanı göstərir
+\item \textbf{Fokal Nöqtə Meyarı:} 3+ plana malik qiymət nöqtələri fokal hesab edilir
+\item \textbf{Bazar Payı Hesablaması:} Hər xidmət növündə operatorların nisbi payları 100\%-ə çatan şəkildə hesablanır
+\item \textbf{İxtisaslaşma Analizi:} Hər operatorun öz portfelindəki xidmət növlərinin payı ayrıca hesablanır
+\end{itemize}
+
+\section{Texniki Əlavələr}
+
+\subsection{İstifadə edilən Proqram Təminatı}
+\begin{itemize}
+\item \textbf{R 4.3.2} - əsas analiz mühiti
+\item \textbf{tidyverse} - verilənlərin işlənməsi və transformasiyası
+\item \textbf{ggplot2} - statistik qrafiklərin yaradılması
+\item \textbf{readxl} - Excel fayllarının oxunması
+\item \textbf{kableExtra} - cədvəl formatlaması və LaTeX çıxışı
+\end{itemize}
+
+\subsection{Fayl Strukturu Overleaf üçün}
+Overleaf-də uğurlu kompilyasiya üçün aşağıdakı struktur tələb olunur:
+
+\begin{verbatim}
+project/
+├── main.tex (bu fayl)
+├── analysis2_files/
+│   └── figure-latex/
+│       ├── libraries-1.png
+│       ├── segment-analysis-1.png  
+│       ├── premium-analysis-1.png
+│       ├── product-differentiation-1.png
+│       ├── market-share-analysis-1.png
+│       └── limitsiz-analysis-1.png
+└── references.bib (əgər istifadə olunursa)
+\end{verbatim}
+
+\subsection{Fiqur Referansları}
+
+Bütün fiqurlar \texttt{analysis2\_files/figure-latex/} qovluğunda yerləşir və aşağıdakı adlara malikdir:
+\begin{itemize}
+\item \texttt{libraries-1.png} - Kitabxana yükləmə prosesi
+\item \texttt{segment-analysis-1.png} - Qiymət seqmentləri analizi  
+\item \texttt{premium-analysis-1.png} - Premium seqment (20+ AZN) analizi
+\item \texttt{product-differentiation-1.png} - Sosial media bazar payları
+\item \texttt{market-share-analysis-1.png} - Ümumi bazar payı analizi
+\item \texttt{limitsiz-analysis-1.png} - Limitsiz paket strategiyaları
+\end{itemize}
+
+\subsection{Cədvəl Formatlaması}
+
+Bütün cədvəllər \texttt{longtable} və \texttt{adjustbox} paketləri ilə formatlanıb. 
+Böyük cədvəllər üçün \texttt{landscape} mövqeyi istifadə edilib.
+
+\end{document}

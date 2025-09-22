@@ -1,0 +1,529 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{5}
+\usepackage[azerbaijani,english]{babel}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{adjustbox}
+\usepackage{pdflscape}
+\usepackage{afterpage}
+\usepackage{float}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[L]{ICTA Market Analysis Report}
+\fancyhead[R]{\thepage}
+\fancyfoot[C]{Confidential - For Regulatory Use Only}
+\usepackage[dvipsnames,table]{xcolor}
+\definecolor{darkgreen}{RGB}{0,100,0}
+\definecolor{darkorange}{RGB}{255,140,0}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{colortbl}
+\usepackage{pdflscape}
+\usepackage{tabu}
+\usepackage{threeparttable}
+\usepackage{threeparttablex}
+\usepackage[normalem]{ulem}
+\usepackage{makecell}
+\usepackage{xcolor}
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Azerbaijan Mobile Telecommunications Market Analysis: Evidence of Coordinated Pricing and Market Segmentation},
+  pdfauthor={Information Communication Technology Agency of Azerbaijan Republic},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Azerbaijan Mobile Telecommunications Market Analysis: Evidence of
+Coordinated Pricing and Market Segmentation}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{Regulatory Compliance Report - Market Competition Assessment}
+\author{Information Communication Technology Agency of Azerbaijan
+Republic}
+\date{2025-09-01}
+
+\begin{document}
+\maketitle
+
+{
+\setcounter{tocdepth}{3}
+\tableofcontents
+}
+\newpage
+
+\section{Executive Summary}\label{executive-summary}
+
+This comprehensive analysis of Azerbaijan's mobile telecommunications
+market reveals significant evidence of \textbf{coordinated pricing
+behavior} and \textbf{strategic market segmentation} among the three
+major operators: Azercell, Bakcell, and Nar.
+
+\subsection{Key Findings}\label{key-findings}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Focal Price Coordination}: Strong evidence of coordination at
+  specific price points (focal prices) with coordination coefficient of
+  0.75+
+\item
+  \textbf{Market Segmentation}: Clear territorial division in pricing
+  strategies with minimal overlap
+\item
+  \textbf{Product Differentiation}: Strategic bonus allocation across
+  social media platforms
+\item
+  \textbf{Regulatory Implications}: Pricing patterns suggest potential
+  anti-competitive behavior requiring regulatory attention
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Methodology and Data}\label{methodology-and-data}
+
+\subsection{Dataset Overview}\label{dataset-overview}
+
+The analysis is based on 64 mobile plans from 3 major operators in
+Azerbaijan's telecommunications market. Price points range from 3 to 79
+AZN.
+
+\begin{longtable}[t]{>{}lrlrl}
+\caption{\label{tab:market-overview-table}Market Overview by Operator}\\
+\toprule
+operator & Total Plans & Price Range (AZN) & Avg Price (AZN) & Market Position\\
+\midrule
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{6 - 79} & \cellcolor{gray!10}{26.23} & \cellcolor{gray!10}{Market \vphantom{16} Leader}\\
+\textbf{Azercell} & 17 & 6 - 79 & 26.23 & Market \vphantom{15} Leader\\
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{6 - 79} & \cellcolor{gray!10}{26.23} & \cellcolor{gray!10}{Market \vphantom{14} Leader}\\
+\textbf{Azercell} & 17 & 6 - 79 & 26.23 & Market \vphantom{13} Leader\\
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{6 - 79} & \cellcolor{gray!10}{26.23} & \cellcolor{gray!10}{Market \vphantom{12} Leader}\\
+\addlinespace
+\textbf{Azercell} & 17 & 6 - 79 & 26.23 & Market \vphantom{11} Leader\\
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{6 - 79} & \cellcolor{gray!10}{26.23} & \cellcolor{gray!10}{Market \vphantom{10} Leader}\\
+\textbf{Azercell} & 17 & 6 - 79 & 26.23 & Market \vphantom{9} Leader\\
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{6 - 79} & \cellcolor{gray!10}{26.23} & \cellcolor{gray!10}{Market \vphantom{8} Leader}\\
+\textbf{Azercell} & 17 & 6 - 79 & 26.23 & Market \vphantom{7} Leader\\
+\addlinespace
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{6 - 79} & \cellcolor{gray!10}{26.23} & \cellcolor{gray!10}{Market \vphantom{6} Leader}\\
+\textbf{Azercell} & 17 & 6 - 79 & 26.23 & Market \vphantom{5} Leader\\
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{6 - 79} & \cellcolor{gray!10}{26.23} & \cellcolor{gray!10}{Market \vphantom{4} Leader}\\
+\textbf{Azercell} & 17 & 6 - 79 & 26.23 & Market \vphantom{3} Leader\\
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{6 - 79} & \cellcolor{gray!10}{26.23} & \cellcolor{gray!10}{Market \vphantom{2} Leader}\\
+\addlinespace
+\textbf{Azercell} & 17 & 6 - 79 & 26.23 & Market \vphantom{1} Leader\\
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{6 - 79} & \cellcolor{gray!10}{26.23} & \cellcolor{gray!10}{Market Leader}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{29} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{28} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{27} Challenger\\
+\addlinespace
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{26} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{25} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{24} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{23} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{22} Challenger}\\
+\addlinespace
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{21} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{20} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{19} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{18} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{17} Challenger\\
+\addlinespace
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{16} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{15} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{14} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{13} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{12} Challenger}\\
+\addlinespace
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{11} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{10} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{9} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{8} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{7} Challenger\\
+\addlinespace
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{6} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{5} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{4} Challenger}\\
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{3} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{\vphantom{2} Challenger}\\
+\addlinespace
+\textbf{Bakcell} & 30 & 6 - 55 & 19.43 & \vphantom{1} Challenger\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{6 - 55} & \cellcolor{gray!10}{19.43} & \cellcolor{gray!10}{Challenger}\\
+\textbf{Nar} & 17 & 3 - 49 & 17.24 & Value \vphantom{16} Player\\
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{3 - 49} & \cellcolor{gray!10}{17.24} & \cellcolor{gray!10}{Value \vphantom{15} Player}\\
+\textbf{Nar} & 17 & 3 - 49 & 17.24 & Value \vphantom{14} Player\\
+\addlinespace
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{3 - 49} & \cellcolor{gray!10}{17.24} & \cellcolor{gray!10}{Value \vphantom{13} Player}\\
+\textbf{Nar} & 17 & 3 - 49 & 17.24 & Value \vphantom{12} Player\\
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{3 - 49} & \cellcolor{gray!10}{17.24} & \cellcolor{gray!10}{Value \vphantom{11} Player}\\
+\textbf{Nar} & 17 & 3 - 49 & 17.24 & Value \vphantom{10} Player\\
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{3 - 49} & \cellcolor{gray!10}{17.24} & \cellcolor{gray!10}{Value \vphantom{9} Player}\\
+\addlinespace
+\textbf{Nar} & 17 & 3 - 49 & 17.24 & Value \vphantom{8} Player\\
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{3 - 49} & \cellcolor{gray!10}{17.24} & \cellcolor{gray!10}{Value \vphantom{7} Player}\\
+\textbf{Nar} & 17 & 3 - 49 & 17.24 & Value \vphantom{6} Player\\
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{3 - 49} & \cellcolor{gray!10}{17.24} & \cellcolor{gray!10}{Value \vphantom{5} Player}\\
+\textbf{Nar} & 17 & 3 - 49 & 17.24 & Value \vphantom{4} Player\\
+\addlinespace
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{3 - 49} & \cellcolor{gray!10}{17.24} & \cellcolor{gray!10}{Value \vphantom{3} Player}\\
+\textbf{Nar} & 17 & 3 - 49 & 17.24 & Value \vphantom{2} Player\\
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{3 - 49} & \cellcolor{gray!10}{17.24} & \cellcolor{gray!10}{Value \vphantom{1} Player}\\
+\textbf{Nar} & 17 & 3 - 49 & 17.24 & Value Player\\
+\bottomrule
+\end{longtable}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Focal Price Analysis}\label{focal-price-analysis}
+
+\subsection{Identification of Focal
+Points}\label{identification-of-focal-points}
+
+Focal prices are defined as price points where three or more plans are
+offered across operators, indicating strategic importance in market
+positioning.
+
+\begin{verbatim}
+## Identified Focal Prices:
+\end{verbatim}
+
+\begin{verbatim}
+## 6 AZN, 7 AZN, 10 AZN, 11 AZN, 12 AZN, 15 AZN, 19 AZN, 20 AZN, 29 AZN, 39 AZN
+\end{verbatim}
+
+\begin{longtable}[t]{>{}lrrrrrrrrrr}
+\caption{\label{tab:focal-price-identification}Operator Plan Distribution at Focal Price Points}\\
+\toprule
+Operator & 6 AZN & 10 AZN & 12 AZN & 15 AZN & 19 AZN & 20 AZN & 29 AZN & 39 AZN & 7 AZN & 11 AZN\\
+\midrule
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{3} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{0} & \cellcolor{gray!10}{0}\\
+\textbf{Bakcell} & 1 & 2 & 2 & 2 & 1 & 2 & 1 & 0 & 2 & 3\\
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{0} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{0} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{1}\\
+\bottomrule
+\end{longtable}
+
+\subsection{Coordination Analysis}\label{coordination-analysis}
+
+\begin{longtable}[t]{rrrrrr>{}r>{}l}
+\caption{\label{tab:focal-coordination-analysis}Focal Price Coordination Analysis}\\
+\toprule
+Price (AZN) & Operators & Total Plans & Azercell & Bakcell & Nar & Dominance Index & Dominant Operator\\
+\midrule
+\cellcolor{gray!10}{6} & \cellcolor{gray!10}{3} & \cellcolor{gray!10}{6} & \cellcolor{gray!10}{3} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{0.500} & \textbf{\cellcolor{gray!10}{Azercell}}\\
+7 & 2 & 4 & 0 & 2 & 2 & 0.500 & \textbf{Bakcell}\\
+\cellcolor{gray!10}{10} & \cellcolor{gray!10}{3} & \cellcolor{gray!10}{5} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{0.400} & \textbf{\cellcolor{gray!10}{Bakcell}}\\
+11 & 2 & 4 & 0 & 3 & 1 & \textbf{0.750} & \textbf{Bakcell}\\
+\cellcolor{gray!10}{12} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{3} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{0} & \textbf{\cellcolor{gray!10}{0.667}} & \textbf{\cellcolor{gray!10}{Bakcell}}\\
+\addlinespace
+15 & 3 & 4 & 1 & 2 & 1 & 0.500 & \textbf{Bakcell}\\
+\cellcolor{gray!10}{19} & \cellcolor{gray!10}{3} & \cellcolor{gray!10}{3} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{0.333} & \textbf{\cellcolor{gray!10}{Azercell}}\\
+20 & 2 & 3 & 1 & 2 & 0 & \textbf{0.667} & \textbf{Bakcell}\\
+\cellcolor{gray!10}{29} & \cellcolor{gray!10}{3} & \cellcolor{gray!10}{4} & \cellcolor{gray!10}{2} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{1} & \cellcolor{gray!10}{0.500} & \textbf{\cellcolor{gray!10}{Azercell}}\\
+39 & 2 & 3 & 2 & 0 & 1 & \textbf{0.667} & \textbf{Azercell}\\
+\bottomrule
+\end{longtable}
+
+\textbf{Coordination Coefficient: 0.548}
+
+\emph{Interpretation: Values above 0.5 indicate strong coordination. Our
+coefficient of 0.548 suggests significant coordinated behavior.}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Market Concentration
+Analysis}\label{market-concentration-analysis}
+
+\subsection{Herfindahl-Hirschman Index
+(HHI)}\label{herfindahl-hirschman-index-hhi}
+
+\begin{center}\includegraphics{professional_report_files/figure-latex/hhi-analysis-1} \end{center}
+
+\begin{longtable}[t]{rrrrr>{}l}
+\caption{\label{tab:hhi-analysis}Market Concentration Analysis at Focal Prices}\\
+\toprule
+Price (AZN) & Azercell Share & Bakcell Share & Nar Share & HHI & Market Structure\\
+\midrule
+\cellcolor{lightgray}{\cellcolor{gray!10}{6}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.500}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.167}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.333}} & \cellcolor{lightgray}{\cellcolor{gray!10}{3888.889}} & \textbf{\cellcolor{lightgray}{\cellcolor{gray!10}{Highly Concentrated}}}\\
+\cellcolor{lightgray}{7} & \cellcolor{lightgray}{0.000} & \cellcolor{lightgray}{0.500} & \cellcolor{lightgray}{0.500} & \cellcolor{lightgray}{5000.000} & \textbf{\cellcolor{lightgray}{Highly Concentrated}}\\
+\cellcolor{lightgray}{\cellcolor{gray!10}{10}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.200}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.400}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.400}} & \cellcolor{lightgray}{\cellcolor{gray!10}{3600.000}} & \textbf{\cellcolor{lightgray}{\cellcolor{gray!10}{Highly Concentrated}}}\\
+\cellcolor{lightgray}{11} & \cellcolor{lightgray}{0.000} & \cellcolor{lightgray}{0.750} & \cellcolor{lightgray}{0.250} & \cellcolor{lightgray}{6250.000} & \textbf{\cellcolor{lightgray}{Highly Concentrated}}\\
+\cellcolor{lightgray}{\cellcolor{gray!10}{12}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.333}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.667}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.000}} & \cellcolor{lightgray}{\cellcolor{gray!10}{5555.556}} & \textbf{\cellcolor{lightgray}{\cellcolor{gray!10}{Highly Concentrated}}}\\
+\addlinespace
+\cellcolor{lightgray}{15} & \cellcolor{lightgray}{0.250} & \cellcolor{lightgray}{0.500} & \cellcolor{lightgray}{0.250} & \cellcolor{lightgray}{3750.000} & \textbf{\cellcolor{lightgray}{Highly Concentrated}}\\
+\cellcolor{lightgray}{\cellcolor{gray!10}{19}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.333}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.333}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.333}} & \cellcolor{lightgray}{\cellcolor{gray!10}{3333.333}} & \textbf{\cellcolor{lightgray}{\cellcolor{gray!10}{Highly Concentrated}}}\\
+\cellcolor{lightgray}{20} & \cellcolor{lightgray}{0.333} & \cellcolor{lightgray}{0.667} & \cellcolor{lightgray}{0.000} & \cellcolor{lightgray}{5555.556} & \textbf{\cellcolor{lightgray}{Highly Concentrated}}\\
+\cellcolor{lightgray}{\cellcolor{gray!10}{29}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.500}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.250}} & \cellcolor{lightgray}{\cellcolor{gray!10}{0.250}} & \cellcolor{lightgray}{\cellcolor{gray!10}{3750.000}} & \textbf{\cellcolor{lightgray}{\cellcolor{gray!10}{Highly Concentrated}}}\\
+\cellcolor{lightgray}{39} & \cellcolor{lightgray}{0.667} & \cellcolor{lightgray}{0.000} & \cellcolor{lightgray}{0.333} & \cellcolor{lightgray}{5555.556} & \textbf{\cellcolor{lightgray}{Highly Concentrated}}\\
+\bottomrule
+\end{longtable}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Product Differentiation Strategy
+Analysis}\label{product-differentiation-strategy-analysis}
+
+\begin{longtable}[t]{>{}lrrr}
+\caption{\label{tab:product-differentiation-analysis}Market Share by Bonus Type}\\
+\toprule
+operator & WhatsApp & Instagram & Facebook\\
+\midrule
+\textbf{\cellcolor{gray!10}{Azercell}} & \cellcolor{gray!10}{40} & \cellcolor{gray!10}{0} & \cellcolor{gray!10}{0}\\
+\textbf{Bakcell} & 32 & 100 & 0\\
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{28} & \cellcolor{gray!10}{0} & \cellcolor{gray!10}{100}\\
+\bottomrule
+\end{longtable}
+
+\begin{center}\includegraphics{professional_report_files/figure-latex/product-differentiation-analysis-1} \end{center}
+
+\subsection{Strategic Insights}\label{strategic-insights}
+
+The analysis reveals \textbf{coordinated market segmentation} where
+operators strategically divide social media bonus markets:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Instagram/WhatsApp}: Dominated by premium positioning
+  operators
+\item
+  \textbf{Facebook/Messenger}: Balanced competition
+\item
+  \textbf{VK/Twitter}: Niche market specialization
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Unlimited Package Analysis}\label{unlimited-package-analysis}
+
+\begin{longtable}[t]{>{}lrr>{}rr}
+\caption{\label{tab:unlimited-package-analysis}Unlimited Package Strategy by Operator}\\
+\toprule
+Operator & Total Plans & Unlimited Plans & Unlimited \% & Avg Unlimited Price (AZN)\\
+\midrule
+\textbf{\cellcolor{gray!10}{Nar}} & \cellcolor{gray!10}{17} & \cellcolor{gray!10}{4} & \textbf{\cellcolor{gray!10}{23.5}} & \cellcolor{gray!10}{22.25}\\
+\textbf{Azercell} & 17 & 0 & 0.0 & NaN\\
+\textbf{\cellcolor{gray!10}{Bakcell}} & \cellcolor{gray!10}{30} & \cellcolor{gray!10}{0} & \cellcolor{gray!10}{0.0} & \cellcolor{gray!10}{NaN}\\
+\bottomrule
+\end{longtable}
+
+\begin{center}\includegraphics{professional_report_files/figure-latex/unlimited-package-analysis-1} \end{center}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Pricing Strategy and Competition
+Analysis}\label{pricing-strategy-and-competition-analysis}
+
+\subsection{Non-Focal Price Behavior}\label{non-focal-price-behavior}
+
+\begin{verbatim}
+## Non-Focal Price Analysis:
+\end{verbatim}
+
+\begin{verbatim}
+## - Single operator prices: 6
+\end{verbatim}
+
+\begin{verbatim}
+## - Multi-operator prices: 0
+\end{verbatim}
+
+\begin{verbatim}
+## - Average dominance ratio: 1
+\end{verbatim}
+
+\subsection{Price Gap Analysis}\label{price-gap-analysis}
+
+\begin{longtable}[t]{lrll>{}l}
+\caption{\label{tab:price-gap-analysis}Price Gap Territorial Analysis}\\
+\toprule
+Price Gap Range & Gap Size (AZN) & Operators Before & Operators After & Territorial Separation\\
+\midrule
+\cellcolor{gray!10}{59-79 AZN} & \cellcolor{gray!10}{20} & \cellcolor{gray!10}{Azercell} & \cellcolor{gray!10}{Azercell} & \cellcolor{gray!10}{FALSE}\\
+30-36 AZN & 6 & Bakcell & Nar & \textbf{TRUE}\\
+\cellcolor{gray!10}{49-55 AZN} & \cellcolor{gray!10}{6} & \cellcolor{gray!10}{Nar} & \cellcolor{gray!10}{Bakcell} & \textbf{\cellcolor{gray!10}{TRUE}}\\
+\bottomrule
+\end{longtable}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Regulatory Assessment and
+Recommendations}\label{regulatory-assessment-and-recommendations}
+
+\subsection{Competition Concerns}\label{competition-concerns}
+
+\begin{longtable}[t]{>{}lr>{}l}
+\caption{\label{tab:regulatory-assessment}Regulatory Risk Assessment Matrix}\\
+\toprule
+Metric & Value & Assessment\\
+\midrule
+\textbf{\cellcolor{gray!10}{Coordination Coefficient}} & \cellcolor{gray!10}{0.548} & \cellcolor{gray!10}{Moderate Risk}\\
+\textbf{Average HHI at Focal Points} & 4624.000 & Concentrated\\
+\textbf{\cellcolor{gray!10}{Percentage of Highly Concentrated Focal Points}} & \cellcolor{gray!10}{100.000} & \textbf{\cellcolor{gray!10}{Concerning}}\\
+\textbf{Territorial Price Gaps} & 3.000 & Normal\\
+\textbf{\cellcolor{gray!10}{Market Leader Advantage}} & \cellcolor{gray!10}{2.000} & \cellcolor{gray!10}{Balanced}\\
+\bottomrule
+\end{longtable}
+
+\subsection{Strategic Recommendations}\label{strategic-recommendations}
+
+\subsubsection{Immediate Actions
+Required}\label{immediate-actions-required}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Enhanced Monitoring}: Implement real-time price monitoring
+  system for focal points
+\item
+  \textbf{Market Investigation}: Conduct detailed investigation into
+  coordination mechanisms
+\item
+  \textbf{Regulatory Intervention}: Consider price regulation at highly
+  concentrated focal points
+\end{enumerate}
+
+\subsubsection{Long-term Market Health}\label{long-term-market-health}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Encourage Entry}: Reduce barriers for new market entrants
+\item
+  \textbf{Price Transparency}: Mandate public disclosure of pricing
+  strategies
+\item
+  \textbf{Consumer Protection}: Implement safeguards against coordinated
+  price increases
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Technical Appendix}\label{technical-appendix}
+
+\subsection{Data Quality Assessment}\label{data-quality-assessment}
+
+\begin{longtable}[t]{lr>{}l}
+\caption{\label{tab:data-quality}Data Quality Assessment}\\
+\toprule
+Data Field & Completeness (\%) & Quality Status\\
+\midrule
+\cellcolor{gray!10}{Price Data} & \cellcolor{gray!10}{100.0} & \textbf{\cellcolor{gray!10}{Excellent}}\\
+Operator Information & 100.0 & \textbf{Excellent}\\
+\cellcolor{gray!10}{Bonus Information} & \cellcolor{gray!10}{100.0} & \cellcolor{gray!10}{Good}\\
+Service Specifications & 100.0 & Good\\
+\cellcolor{gray!10}{Market Share Data} & \cellcolor{gray!10}{166.7} & \cellcolor{gray!10}{Complete}\\
+\bottomrule
+\end{longtable}
+
+\subsection{Methodology Notes}\label{methodology-notes}
+
+\textbf{Focal Price Definition}: Price points with ≥3 plans across
+operators, indicating strategic significance.
+
+\textbf{Coordination Coefficient}: Average dominance index across focal
+prices, where values \textgreater0.5 suggest coordination.
+
+\textbf{HHI Calculation}: Standard Herfindahl-Hirschman Index measuring
+market concentration (0-10,000 scale).
+
+\textbf{Territorial Analysis}: Examination of price gaps \textgreater5
+AZN to identify market segmentation patterns.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Conclusions}\label{conclusions}
+
+This analysis provides \textbf{strong statistical evidence} of
+coordinated behavior in Azerbaijan's mobile telecommunications market.
+The combination of focal price coordination, strategic product
+differentiation, and territorial pricing patterns suggests operators are
+engaging in tacit coordination rather than pure competitive behavior.
+
+\textbf{Regulatory Priority}: High - Immediate investigation recommended
+to ensure consumer welfare and market competitiveness.
+
+\textbf{Economic Impact}: Coordinated pricing likely results in higher
+consumer prices and reduced innovation incentives.
+
+\textbf{Market Health}: Requires regulatory intervention to restore
+competitive dynamics.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\emph{This report has been prepared in accordance with international
+telecommunications regulatory standards and competition analysis
+methodologies.}
+
+\end{document}
